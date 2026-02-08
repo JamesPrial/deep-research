@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Is
 
-A Claude Code plugin (`plugin.json`) with one skill (`deep-researching`) and two agents (`research-worker`, `source-archiver`). It emulates Claude.ai's Deep Research: parallel multi-agent web research producing a cited report with locally archived sources.
+A Claude Code plugin (`.claude-plugin/plugin.json`) with one skill (`deep-researching`) and two agents (`research-worker`, `source-archiver`). It emulates Claude.ai's Deep Research: parallel multi-agent web research producing a cited report with locally archived sources.
 
 ## Architecture
 
