@@ -1,0 +1,10 @@
+{
+  "name": "deep-research",
+  "description": "Deep research agent: parallel web research with source archival and cited reports",
+  "version": "0.1.0",
+  "author": {
+    "name": "James Prial"
+  },
+  "license": "MIT",
+  "keywords": ["research", "web-search", "citations", "reports", "multi-agent"]
+}
